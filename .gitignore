@@ -1,0 +1,20 @@
+# 秘密
+.env
+.env.*
+!.env.example
+# Claude Code の個人設定・接続設定（コミットしない）
+.claude/settings.local.json
+.mcp.json
+# 作業でできるもの
+out/
+.work_*/
+.sample_work/
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.aiff
+!examples/output/*.jpg

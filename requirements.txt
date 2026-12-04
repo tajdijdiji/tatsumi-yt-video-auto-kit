@@ -1,0 +1,5 @@
+# 基本機能（カット・字幕の焼き込み・テロップ・BGM・解説動画・ショート・サムネ・点検）は
+# Python 標準ライブラリだけで動きます。追加で入れるものはありません。
+# 別に要るもの: ffmpeg（drawtext が使えるもの）、日本語フォント
+#
+# 文字起こしを使うときだけ: python3 -m pip install -r requirements-whisper.txt

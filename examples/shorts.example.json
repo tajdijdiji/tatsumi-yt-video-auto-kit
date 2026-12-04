@@ -1,0 +1,13 @@
+{
+  "_memo": "長い動画から縦型ショートを切り出す指示。ご本人の動画か、許可をもらった動画だけに使う",
+  "src": "raw/long.mp4",
+  "srt": "long.srt",
+  "layout": "blur",
+  "caption_style": "white",
+  "out_dir": "out/shorts",
+  "items": [
+    {"in": 61.2, "out": 104.8, "title": "無音カットは自動でいい"},
+    {"in": 240.0, "out": 286.5, "title": "字幕は固有名詞だけ見直す", "layout": "fill", "crop_x": 0.5,
+     "telops": [{"text": "ここが大事", "start": 3.0, "end": 6.0, "style": "box"}]}
+  ]
+}

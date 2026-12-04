@@ -1,0 +1,80 @@
+{
+  "_memo": "無音カットの下書き。言い直しは文字起こしと照らして clips を消す/直す。",
+  "output": "out/final.mp4",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "layout": "fit",
+  "clips": [
+    {
+      "src": "raw/talk.mp4",
+      "in": 0.581,
+      "out": 5.801
+    },
+    {
+      "src": "raw/talk.mp4",
+      "in": 7.136,
+      "out": 8.737
+    },
+    {
+      "src": "raw/talk.mp4",
+      "in": 9.583,
+      "out": 13.348
+    },
+    {
+      "src": "raw/talk.mp4",
+      "in": 15.542,
+      "out": 18.771
+    },
+    {
+      "src": "raw/talk.mp4",
+      "in": 19.72,
+      "out": 24.961
+    },
+    {
+      "src": "raw/talk.mp4",
+      "in": 26.43,
+      "out": 28.821
+    }
+  ],
+  "captions": {
+    "srt": "raw/talk.srt",
+    "timeline": "source"
+  },
+  "telops": [
+    {
+      "text": "ポイントは3つ",
+      "start": 3.0,
+      "end": 5.0,
+      "style": "accent"
+    },
+    {
+      "text": "無音カット",
+      "start": 5.5,
+      "end": 7.5,
+      "style": "box"
+    }
+  ],
+  "bgm": {
+    "src": "bgm/sample_bgm.wav",
+    "volume": 0.12,
+    "duck": true
+  },
+  "sfx": [
+    {
+      "src": "se/pop.wav",
+      "at": 3.0
+    },
+    {
+      "src": "se/ding.wav",
+      "at": 5.5,
+      "volume": 0.5
+    }
+  ],
+  "thumbnail": {
+    "at": 4.0,
+    "text": "動画編集を|自動にする"
+  }
+}

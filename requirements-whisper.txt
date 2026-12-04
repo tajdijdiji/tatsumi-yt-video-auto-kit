@@ -1,0 +1,2 @@
+# 文字起こし（任意）。faster-whisper は MIT ライセンス。初回にモデルを自動ダウンロードします
+faster-whisper>=1.0.0

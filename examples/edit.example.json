@@ -1,0 +1,23 @@
+{
+  "_memo": "編集指示書の見本。_ で始まる項目はメモで、書き出しには使われません",
+  "output": "out/final.mp4",
+  "size": [1920, 1080],
+  "fps": 30,
+  "layout": "fit",
+  "clips": [
+    {"src": "raw/talk.mp4", "in": 0.48, "out": 4.22},
+    {"src": "raw/talk.mp4", "in": 5.38, "out": 7.02},
+    {"src": "raw/screen.mp4", "in": 10.0, "out": 16.0, "mute": true},
+    {"src": "raw/fig.png", "duration": 3.0},
+    {"src": "raw/talk.mp4", "in": 7.68, "out": 10.82}
+  ],
+  "captions": {"srt": "raw.srt", "timeline": "source", "style": "white", "width": 24},
+  "telops": [
+    {"text": "ポイントは3つ", "start": 3.0, "end": 5.5, "style": "accent"},
+    {"text": "画面で見せます", "start": 5.5, "end": 8.0, "style": "lower"}
+  ],
+  "bgm": {"src": "bgm/bgm.mp3", "volume": 0.12, "duck": true, "fade_in": 0.5, "fade_out": 2},
+  "sfx": [{"src": "se/pop.wav", "at": 3.0, "volume": 0.7}],
+  "loudnorm": {"target": -14},
+  "thumbnail": {"at": 2.0, "text": "動画編集を|自動にする"}
+}
